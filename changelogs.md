@@ -1,3 +1,21 @@
+# [12/23/2026]
+- <b>December 2026 Security Update</b>
+- Upstream trees from LineageOS
+- Upstream kernel to 5.10.276
+- Fix FaceUnlock (ParanoidSense) where it keeps saying "Something went wrong, Try again." for every 4 hours + improvement
+### Changes from LineageOS mt6895/plato trees:
+- Drop unused NFC configs / blobs
+- Pull missing fts touch firmware
+- Grab LPPeServices blobs from Pacman + Pull LBS Blobs
+- Support A-GPS Toggle
+- Build the MediaTek Wi-Fi HAL and wpa_supplicant_8 lib
+
+## Changes from LineageOS mt6895/plato trees:
+- Drop unused NFC configs / blobs
+- Pull missing fts touch firmware
+- Grab LPPeServices blobs from Pacman + Pull LBS Blobs
+- Support A-GPS Toggle
+- Build the MediaTek Wi-Fi HAL and wpa_supplicant_8 lib
 # [11/14/2026]
 - [PixelOS November 2026 Update](https://blog.pixelos.net/blogs/2026-11-09-November-Update)
 - Synced MT6895 Kernel source from LineageOS
